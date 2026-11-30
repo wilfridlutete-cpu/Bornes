@@ -14,7 +14,7 @@ Les doublons entre sources sont fusionnés automatiquement.
 - **Trajet et recharge** : saisissez départ, arrivée, véhicule et niveau de batterie. La page trace l'itinéraire, indique où la batterie
   atteindra la réserve et propose trois choix le long de la route : recharge rapide, moyenne et lente, chacune avec son coût estimé,
   sa durée de charge et le détour, classées selon le prix et la durée. Un clic ouvre l'itinéraire Google Maps avec l'arrêt.
-  Lien direct possible : `?batterie=45&depart=Ixelles&arrivee=Namur`.
+  Lien direct possible : `carte.html?batterie=45&depart=Ixelles&arrivee=Namur`.
 - **Densité** : carte de chaleur pour repérer les zones bien ou mal équipées.
 - **Statistiques** : bornes par opérateur, par vitesse, par prise, par commune, puissance moyenne par opérateur, moyens de paiement.
 - **Liste** : tableau triable (puissance, opérateur, commune, distance) ; un clic place la borne sur la carte.
@@ -37,7 +37,8 @@ export CSV des bornes filtrées, et dans chaque fiche des liens vers l'itinérai
 
 | Fichier | Rôle |
 | --- | --- |
-| `index.html` | La carte BelgoElect. |
+| `index.html` | La page d’accueil de BelgoElect. |
+| `carte.html` | La carte BelgoElect. |
 | `accueil.html`, `mobile.html`, `assets/` | Pages de présentation et ressources de BelgoElect. |
 | `data/bornes-local.js` | Copie du GeoJSON pour ouvrir la carte directement depuis un dossier. |
 | `scripts/fetch_bornes.py` | Collecte les bornes via l'API Overpass, rattache chaque borne à sa commune et écrit `data/`. Python 3.10+, sans dépendance. |

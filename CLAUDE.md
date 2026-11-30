@@ -9,7 +9,7 @@ En ligne : https://wilfridlutete-cpu.github.io/bornes/ (dépôt séparé wilfrid
 - Données OSM sous ODbL : la mention « © contributeurs OpenStreetMap » reste visible sur la carte.
 - Pas de données copiées depuis Google Maps, Chargemap ou electrify.brussels (conditions d'utilisation) : les liens Google Maps (itinéraire, Street View) sont de simples liens sortants.
 - Interface en français ; une version néerlandaise est prévue (fichier de traduction, pas de duplication de la page).
-- `index.html` reste un seul fichier sans étape de build. Bibliothèques chargées depuis unpkg, versions figées
+- `carte.html` reste un seul fichier sans étape de build. Bibliothèques chargées depuis unpkg, versions figées
   (leaflet 1.9.4, leaflet.markercluster 1.5.3, leaflet.heat 0.2.0).
 - Le script `scripts/fetch_bornes.py` n'utilise que la bibliothèque standard Python.
 - Ne jamais écraser `data/` par une collecte incomplète (garde-fou : moins de 1 000 bornes OSM = échec).
@@ -32,7 +32,7 @@ puissance_kw (nombre ou null), classe (lente | acceleree | rapide | ultra | inco
 prises (liste), points, payant (oui | non | ""), tarif (tag charge), paiement (liste : Carte bancaire, Application,
 Badge RFID, Sans identification), stationnement_payant (oui | non | ""), acces, horaires, h24 (booléen), verifie_le.
 Le fichier publié omet les propriétés vides ou par défaut ; la page les recrée (fonction upgrade).
-Le regroupement des opérateurs (liste RESEAUX) existe en double : script Python et index.html. Les garder identiques.
+Le regroupement des opérateurs (liste RESEAUX) existe en double : script Python et carte.html. Les garder identiques.
 
 ## Seuils de puissance
 lente < 22 kW ≤ accélérée < 50 kW ≤ rapide < 150 kW ≤ ultra-rapide. DC = prise CCS/CHAdeMO/Tesla ou ≥ 50 kW.
