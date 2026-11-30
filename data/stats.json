@@ -1,30 +1,30 @@
 {
-  "genere_le": "2026-11-28T10:56:24Z",
-  "total": 7321,
-  "points": 26051,
+  "genere_le": "2026-11-30T12:14:21Z",
+  "total": 7327,
+  "points": 26068,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5569
+    "OpenStreetMap": 5575
   },
   "par_region": {
     "Bruxelles-Capitale": 1973,
-    "Flandre": 4619,
+    "Flandre": 4625,
     "Wallonie": 729
   },
   "par_classe": {
     "lente": 1389,
     "acceleree": 1245,
     "rapide": 223,
-    "inconnue": 4098,
+    "inconnue": 4104,
     "ultra": 366
   },
   "par_reseau": {
-    "Non renseigné": 2069,
-    "Allego": 1057,
-    "TotalEnergies": 1032,
+    "Non renseigné": 2067,
+    "Allego": 1056,
+    "TotalEnergies": 1042,
     "EnergyVision": 848,
     "ENGIE Vianeo": 290,
-    "Blue Corner": 197,
+    "Blue Corner": 196,
     "DATS 24 (Colruyt)": 147,
     "Electra": 120,
     "Lidl": 107,
@@ -43,8 +43,8 @@
     "Last Mile Solutions": 35,
     "EZ Charge": 32,
     "E-Flux": 28,
+    "Luminus": 24,
     "Interparking": 23,
-    "Luminus": 23,
     "ChargePoint": 22,
     "EnergyDrive": 20,
     "STIB/MIVB": 19,
@@ -126,7 +126,6 @@
     "Gemeente Brakel": 2,
     "Audi Don Bosco": 2,
     "Stad Brugge": 2,
-    "VitaeMobility": 2,
     "Febelco Izegem": 2,
     "Proximus": 2,
     "Threeforce Charging Station": 2,
@@ -208,6 +207,7 @@
     "Toerisme Ronse": 1,
     "icu": 1,
     "Fietspunt Stadspark": 1,
+    "VitaeMobility": 1,
     "Frituur Den Heikanter": 1,
     "Gemeente Zemst": 1,
     "Private": 1,
