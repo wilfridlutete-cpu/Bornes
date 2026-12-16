@@ -60,8 +60,17 @@ def collect(regions, convert):
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "belgium.osm.pbf"
         subset = Path(tmp) / "subset.osm.pbf"
-        subprocess.run(["curl", "-fsSL", "--retry", "2", "--max-time", "300", "-o", raw,
-                        "https://download.geofabrik.de/europe/belgium-latest.osm.pbf"], check=True)
+        url = "https://download.geofabrik.de/europe/belgium-latest.osm.pbf"
+        for attempt in range(3):
+            result = subprocess.run(["curl", "-fsSL", "--connect-timeout", "30",
+                                     "--speed-limit", "1024", "--speed-time", "90",
+                                     "-C", "-", "-o", raw, url])
+            if result.returncode == 0:
+                break
+            if result.returncode in (33, 36, 22):
+                # Si le miroir refuse la reprise, recommencer le fichier temporaire.
+                raw.unlink(missing_ok=True)
+        result.check_returncode()
         subprocess.run(["osmium", "tags-filter", raw, "nw/amenity=charging_station",
                         "r/admin_level=4,8", "-o", subset], check=True)
         reader = Belgique()

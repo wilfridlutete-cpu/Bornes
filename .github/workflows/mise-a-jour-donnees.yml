@@ -20,7 +20,7 @@ concurrency:
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
         with:
@@ -48,11 +48,13 @@ jobs:
           if sudo apt-get -o Acquire::Retries=2 update -qq && sudo apt-get install -y osmium-tool && python -m pip install "osmium>=4,<5" "shapely>=2,<3"; then
             mode=(--geofabrik)
           fi
+          limite=45m
           for attente in 0 60 180; do
             sleep "$attente"
-            if timeout 28m python -u scripts/fetch_bornes.py "${mode[@]}"; then
+            if timeout "$limite" python -u scripts/fetch_bornes.py "${mode[@]}"; then
               exit 0
             fi
+            limite=28m
             mode=()
             echo "::warning::Collecte interrompue ou incomplète."
           done
