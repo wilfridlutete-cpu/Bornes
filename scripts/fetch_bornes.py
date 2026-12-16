@@ -54,17 +54,17 @@ OVERPASS_URLS = [
 REGIONS = {"BE-BRU": "Bruxelles-Capitale", "BE-VLG": "Flandre", "BE-WAL": "Wallonie"}
 
 QUERY_TEMPLATE = """
-[out:json][timeout:300];
+[out:json][timeout:170];
 area["ISO3166-2"="{code}"]->.r;
 (
   node["amenity"="charging_station"](area.r);
   way["amenity"="charging_station"](area.r);
 );
-out center tags;
+out body center;
 """
 # Commune de chaque borne OSM : on parcourt les communes (admin_level 8) de la région.
 COMMUNES_TEMPLATE = """
-[out:json][timeout:600];
+[out:json][timeout:90];
 area["ISO3166-2"="{code}"]->.r;
 rel(area.r)["boundary"="administrative"]["admin_level"="8"];
 map_to_area->.communes;
@@ -154,17 +154,27 @@ def http(url: str, data: bytes | None = None, timeout: int = 660) -> dict:
         return json.load(resp)
 
 
-def overpass(query: str) -> dict:
+def overpass(query: str, *, optional: bool = False) -> dict:
     data = urllib.parse.urlencode({"data": query}).encode()
     last_error = None
-    for url in OVERPASS_URLS:
-        for attempt in range(2):
+    for attempt in range(1 if optional else 2):
+        for index, url in enumerate(OVERPASS_URLS):
             try:
-                return http(url, data)
+                # Certains intermédiaires refusent les POST. La requête tient dans une URL.
+                timeout = 100 if optional else 190
+                result = (http(url + "?" + data.decode(), timeout=timeout) if attempt
+                          else http(url, data, timeout=timeout))
+                # Overpass peut signaler un dépassement de délai même sous HTTP 200.
+                if result.get("remark") or not result.get("elements"):
+                    raise ValueError(result.get("remark") or "réponse vide")
+                return result
             except Exception as exc:  # serveur saturé, délai dépassé…
                 last_error = exc
                 print(f"  ! {url} essai {attempt + 1} : {exc}", file=sys.stderr)
-                time.sleep(20)
+                if index + 1 < len(OVERPASS_URLS):
+                    time.sleep(10)
+        if not optional and attempt == 0:
+            time.sleep(60)
     raise RuntimeError(f"Tous les serveurs Overpass ont échoué : {last_error}")
 
 
@@ -469,7 +479,7 @@ def communes_par_borne(code: str, region: str) -> dict:
     lang = "name:nl" if region == "Flandre" else "name:fr"
     mapping, current = {}, ""
     try:
-        result = overpass(COMMUNES_TEMPLATE.format(code=code))
+        result = overpass(COMMUNES_TEMPLATE.format(code=code), optional=True)
     except RuntimeError as exc:
         print(f"  ! communes indisponibles pour {region} : {exc}", file=sys.stderr)
         return mapping
@@ -484,6 +494,13 @@ def communes_par_borne(code: str, region: str) -> dict:
 
 def collect_osm() -> list[dict]:
     features, seen = [], set()
+    previous = OUT_DIR / "bornes.geojson"
+    cached = {}
+    if previous.exists():
+        for feature in json.loads(previous.read_text(encoding="utf-8"))["features"]:
+            p = feature["properties"]
+            if p.get("osm_id") and p.get("commune"):
+                cached[p["osm_id"]] = p["commune"]
     for code, region in REGIONS.items():
         print(f"OpenStreetMap — {region}…")
         result = overpass(QUERY_TEMPLATE.format(code=code))
@@ -494,12 +511,15 @@ def collect_osm() -> list[dict]:
             key = f"{el['type']}/{el['id']}"
             if key in seen:
                 continue
-            f = to_feature(el, region, communes.get(key, ""))
+            f = to_feature(el, region, communes.get(key) or el.get("tags", {}).get("addr:city")
+                           or cached.get(key, ""))
             if f:
                 features.append(f)
                 seen.add(key)
                 n += 1
         print(f"  {n} bornes ({len(communes)} rattachées à une commune)")
+        if not n:
+            raise RuntimeError(f"Aucune borne exploitable en {region}")
         time.sleep(5)
     return features
 
@@ -685,6 +705,16 @@ def ecrire(features: list[dict]) -> None:
     print(f"Terminé : {len(features)} bornes ({stats['points']} points de charge) écrites dans {OUT_DIR}")
 
 
+def verifier_regions(features: list[dict]) -> None:
+    stats = OUT_DIR / "stats.json"
+    previous = json.loads(stats.read_text(encoding="utf-8"))["par_region"] if stats.exists() else {}
+    for region in REGIONS.values():
+        count = sum(f["properties"]["region"] == region for f in features)
+        if not count or count < previous.get(region, 0) * 0.8:
+            raise RuntimeError(f"Collecte suspecte en {region} ({count} bornes, "
+                               f"{previous.get(region, 0)} précédemment). Publication suspendue.")
+
+
 def main() -> None:
     offline = "--hors-ligne" in sys.argv
     print("Bruxelles Mobilité…")
@@ -703,6 +733,7 @@ def main() -> None:
         # Garde-fou : ne jamais écraser un bon fichier par une collecte ratée.
         sys.exit(f"Seulement {len(osm)} bornes OpenStreetMap : collecte jugée incomplète, fichiers non modifiés.")
     toutes = fusionner(officiels, osm)
+    verifier_regions(toutes)
     communes_bruxelles(toutes)
     ecrire(toutes)
 

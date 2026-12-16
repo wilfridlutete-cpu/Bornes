@@ -2,9 +2,9 @@ name: Mise à jour des données
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # chaque nuit vers 4 h, heure belge (02:17 UTC)
-  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
-  push:                     # relance aussi quand le script de collecte change
+    - cron: "17 2,6,10,14,18,22 * * *"
+  workflow_dispatch:
+  push:
     branches: [main]
     paths:
       - "scripts/**"
@@ -13,33 +13,61 @@ on:
 permissions:
   contents: write
 
-concurrency:              # une seule collecte à la fois ; la plus récente remplace l'autre
+concurrency:
   group: collecte-bornes
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 60     # 6 requêtes Overpass (bornes + communes par région)
+    timeout-minutes: 100
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - name: Vérifier la dernière publication (jour UTC)
+        id: controle
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]] && jq -e --arg jour "$(date -u +%F)" '.genere_le | startswith($jour)' data/stats.json >/dev/null; then
+            echo "fait=oui" >> "$GITHUB_OUTPUT"
+            echo "Données déjà publiées aujourd’hui."
+          fi
+
+      - uses: actions/setup-python@v6
+        if: steps.controle.outputs.fait != 'oui'
         with:
           python-version: "3.12"
 
-      - name: Collecter les bornes depuis OpenStreetMap
-        run: python scripts/fetch_bornes.py
-
-      - name: Publier si les données ont changé
+      - name: Collecter et contrôler les bornes belges
+        if: steps.controle.outputs.fait != 'oui'
         run: |
-          git config user.name  "github-actions[bot]"
+          for attente in 0 60 180; do
+            sleep "$attente"
+            if timeout 30m python -u scripts/fetch_bornes.py; then
+              exit 0
+            fi
+            echo "::warning::Collecte interrompue ou incomplète."
+          done
+          echo "::error::Trois essais infructueux. Reprise au prochain créneau."
+          exit 1
+
+      - name: Publier les données validées
+        if: steps.controle.outputs.fait != 'oui'
+        run: |
+          git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if git diff --cached --quiet; then
-            echo "Aucun changement."
-          else
-            git commit -m "Données : mise à jour du $(date -u +%Y-%m-%d)"
-            git pull --rebase origin main
-            git push
+            exit 0
           fi
+          git commit -m "Données : mise à jour du $(date -u +%Y-%m-%d)"
+          for attente in 0 15 60; do
+            sleep "$attente"
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+          done
+          exit 1
