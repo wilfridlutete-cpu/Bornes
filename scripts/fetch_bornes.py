@@ -14,7 +14,7 @@ Usage :
   python scripts/fetch_bornes.py              collecte complète (réseau requis)
   python scripts/fetch_bornes.py --hors-ligne Bruxelles seulement, depuis sources/evse_bruxelles.csv
 Sortie : data/bornes.geojson, data/bornes.csv, data/stats.json
-Bibliothèque standard Python uniquement (3.10+).
+Option --geofabrik : curl, osmium-tool et modules Python osmium et shapely.
 """
 import csv
 import json
@@ -728,7 +728,11 @@ def main() -> None:
 
     print("Région flamande…")
     officiels += collect_vlaanderen()
-    osm = collect_osm()
+    if "--geofabrik" in sys.argv:
+        import geofabrik
+        osm = geofabrik.collect(REGIONS, to_feature)
+    else:
+        osm = collect_osm()
     if len(osm) < 1000:
         # Garde-fou : ne jamais écraser un bon fichier par une collecte ratée.
         sys.exit(f"Seulement {len(osm)} bornes OpenStreetMap : collecte jugée incomplète, fichiers non modifiés.")
