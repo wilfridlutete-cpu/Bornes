@@ -2426,7 +2426,7 @@ OpenStreetMap,node/8783724581,,Allego,Allego,Allego,Flandre,Hasselt,,,,non,incon
 OpenStreetMap,node/8785033485,,Allego,Allego,Allego,Flandre,Alken,,,,non,inconnue,,,2,Voiture,oui,,,,customers,,non,,50.874249,5.305959
 OpenStreetMap,node/8794571943,,Allego,Allego,Allego,Flandre,Tienen,,,,non,inconnue,,,2,Voiture,oui,,,,customers,,non,,50.800624,4.953767
 OpenStreetMap,node/8796494250,,Allego,Allego,Allego,Flandre,Tongeren-Borgloon,,,,non,inconnue,,,2,Voiture,oui,,,,customers,,non,,50.810618,5.343988
-OpenStreetMap,node/8804704037,,,Mobilityplus.be,Mobility Plus,Flandre,Antwerpen,,,,non,inconnue,,,2,Voiture,oui,,Carte bancaire,,customers,,non,,51.237407,4.408926
+OpenStreetMap,node/8804704037,,,Mobilityplus.be,Mobility Plus,Flandre,Antwerpen,,,,non,inconnue,DC,CCS,2,Voiture,oui,,Carte bancaire,,customers,,non,,51.237407,4.408926
 OpenStreetMap,node/8804877302,,,,Non renseigné,Flandre,Waregem,,,,non,inconnue,,,2,Voiture,,,,,private,,non,,50.856509,3.396153
 OpenStreetMap,node/8804877303,,,,Non renseigné,Flandre,Waregem,,,,non,inconnue,,,2,Voiture,,,,,private,,non,,50.856551,3.396119
 OpenStreetMap,node/8805291887,,Allego,Allego,Allego,Flandre,Tongeren-Borgloon,,,11.0,non,lente,AC,Type 2,2,Voiture,oui,,,,yes,,non,,50.801382,5.354243
