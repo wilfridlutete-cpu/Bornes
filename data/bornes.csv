@@ -4334,7 +4334,7 @@ OpenStreetMap,node/11581565911,,,Equans,ENGIE Vianeo,Bruxelles-Capitale,Bruxelle
 OpenStreetMap,node/11581565912,,,Equans,ENGIE Vianeo,Bruxelles-Capitale,Bruxelles,,,,non,inconnue,AC,Type 2,2,Voiture,,,,,,,non,,50.813741,4.381318
 OpenStreetMap,node/11581652315,,,,Non renseigné,Wallonie,Fléron,,,,non,inconnue,,,2,Vélo,non,,,,yes,,non,,50.613962,5.681812
 OpenStreetMap,node/11584342238,,,Engie,ENGIE Vianeo,Flandre,Nazareth-De Pinte,,,,non,inconnue,,,2,Voiture,oui,,,,,,non,,50.992376,3.650995
-OpenStreetMap,node/11585466820,,,DATS 24,DATS 24 (Colruyt),Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.588184,4.911954
+OpenStreetMap,node/11585466820,,,DATS 24,DATS 24 (Colruyt),Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.588208,4.911968
 OpenStreetMap,node/11586473174,,,Allego,Allego,Flandre,Hasselt,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.938875,5.338862
 OpenStreetMap,node/11591753482,,,,Non renseigné,Wallonie,Durbuy,,,,non,inconnue,,,4,Voiture,,,,,customers,,non,,50.376753,5.591529
 OpenStreetMap,node/11592703092,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,2,Voiture,oui,,,,,,non,,51.059723,3.730697
@@ -6884,6 +6884,8 @@ OpenStreetMap,node/14489863145,,,Stad Antwerpen,Stad Antwerpen,Flandre,Antwerpen
 OpenStreetMap,node/14492125452,,,,Non renseigné,Wallonie,Amay,,,,non,inconnue,,,,Vélo,non,,,,,,non,,50.548425,5.31848
 OpenStreetMap,node/14492125453,,,,Non renseigné,Wallonie,Amay,,,,non,inconnue,,,,Vélo,non,,,,,,non,,50.548426,5.318485
 OpenStreetMap,node/14492682916,,,Engie,ENGIE Vianeo,Flandre,Bonheiden,,,22.0,non,acceleree,AC,Type 2,4,Voiture,oui,,,,,,non,,51.021471,4.552345
+OpenStreetMap,node/14497642082,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492177,5.09285
+OpenStreetMap,node/14497642083,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492141,5.092863
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767077
