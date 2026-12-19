@@ -1,22 +1,22 @@
 {
-  "genere_le": "2026-12-18T01:39:21Z",
-  "total": 7383,
-  "points": 26258,
+  "genere_le": "2026-12-19T01:26:05Z",
+  "total": 7385,
+  "points": 26261,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5631
+    "OpenStreetMap": 5633
   },
   "par_region": {
     "Bruxelles-Capitale": 1972,
-    "Flandre": 4670,
-    "Wallonie": 741
+    "Flandre": 4671,
+    "Wallonie": 742
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1249,
     "rapide": 223,
-    "inconnue": 4153,
-    "ultra": 368
+    "inconnue": 4154,
+    "ultra": 369
   },
   "par_reseau": {
     "Non renseigné": 2101,
@@ -79,6 +79,7 @@
     "Spirii": 5,
     "CenEnergy": 5,
     "Smoov": 5,
+    "ThePluginCompany": 5,
     "Emyon": 5,
     "charge.brussels": 5,
     "Blulinc": 4,
@@ -89,7 +90,6 @@
     "Delhaize": 4,
     "Stad Halle": 4,
     "Alego": 4,
-    "ThePluginCompany": 4,
     "ORANGE Charging": 4,
     "Decat": 4,
     "CircleK": 4,
@@ -114,6 +114,7 @@
     "Jumbo Food Markt": 3,
     "TCB": 3,
     "Elektra": 3,
+    "Bellade": 3,
     "Boostcharge": 3,
     "DAT": 3,
     "Monta ApS": 2,
@@ -142,7 +143,6 @@
     "CKS": 2,
     "Bike Energie": 2,
     "Autel": 2,
-    "Bellade": 2,
     "De Pollepel": 2,
     "Opzoekingscentrum voor de Wegenbouw": 2,
     "Diego": 2,
