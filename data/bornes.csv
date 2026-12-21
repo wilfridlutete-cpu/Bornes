@@ -2273,7 +2273,7 @@ OpenStreetMap,node/8242984290,,,Allego,Allego,Flandre,Wervik,,,,non,inconnue,,,2
 OpenStreetMap,node/8243931645,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,1,Voiture,oui,,,,yes,,non,,51.02776,3.708799
 OpenStreetMap,node/8245605709,,,,Non renseigné,Flandre,Lochristi,,,,non,inconnue,,,2,Voiture,,,,,,24/7,oui,,51.200293,3.888475
 OpenStreetMap,node/8245992797,,,Blue Corner,Blue Corner,Flandre,Antwerpen,,,,non,inconnue,,,2,Voiture,,,,,,,non,,51.220319,4.469067
-OpenStreetMap,node/8247215276,,,Allego,Allego,Flandre,Lubbeek,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.895814,4.767306
+OpenStreetMap,node/8247215276,,,Allego,Allego,Flandre,Lubbeek,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.895874,4.767306
 OpenStreetMap,node/8252134846,,,,Non renseigné,Flandre,Nazareth-De Pinte,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.973964,3.615719
 OpenStreetMap,node/8260050881,,,Allego,Allego,Flandre,Grimbergen,,,22.0,non,acceleree,AC,Type 2,2,Voiture,oui,,,,,,non,,50.90964,4.355777
 OpenStreetMap,node/8270769598,,,Allego,Allego,Flandre,Grimbergen,,,11.0,non,lente,AC,Type 2,2,Voiture,oui,,,,,,non,,50.912728,4.35334
@@ -6888,6 +6888,7 @@ OpenStreetMap,node/14497642082,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnu
 OpenStreetMap,node/14497642083,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnue,,,,Voiture,oui,,,,,,non,,50.492141,5.092863
 OpenStreetMap,node/14501263059,,,ThePluginCompany,ThePluginCompany,Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.587277,4.911585
 OpenStreetMap,node/14501703866,,,Bellade,Bellade,Flandre,Putte,,,160.0,non,ultra,DC,CCS,2,Voiture,,,,,,,non,,51.061221,4.657662
+OpenStreetMap,node/14505945744,,,TotalEnergies,TotalEnergies,Flandre,Lubbeek,,,22.0,non,acceleree,AC,Type 2,4,Voiture,,,,,,,non,,50.895928,4.767309
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767077

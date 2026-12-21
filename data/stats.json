@@ -1,19 +1,19 @@
 {
-  "genere_le": "2026-12-20T01:09:56Z",
-  "total": 7386,
-  "points": 26262,
+  "genere_le": "2026-12-21T01:22:47Z",
+  "total": 7387,
+  "points": 26266,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5634
+    "OpenStreetMap": 5635
   },
   "par_region": {
     "Bruxelles-Capitale": 1972,
-    "Flandre": 4672,
+    "Flandre": 4673,
     "Wallonie": 742
   },
   "par_classe": {
     "lente": 1390,
-    "acceleree": 1249,
+    "acceleree": 1250,
     "rapide": 223,
     "inconnue": 4155,
     "ultra": 369
@@ -21,7 +21,7 @@
   "par_reseau": {
     "Non renseigné": 2102,
     "Allego": 1059,
-    "TotalEnergies": 1043,
+    "TotalEnergies": 1044,
     "EnergyVision": 860,
     "ENGIE Vianeo": 293,
     "Blue Corner": 196,
