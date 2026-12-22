@@ -3781,7 +3781,7 @@ OpenStreetMap,node/10815022200,,,PitPoint,TotalEnergies,Bruxelles-Capitale,Bruxe
 OpenStreetMap,node/10820041194,,,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,6,Vélo,,,,,,24/7,oui,,50.870571,5.51789
 OpenStreetMap,node/10821717767,,Fietsparadijs Limburg,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,,Voiture|Vélo,,,,,,,non,,50.865775,5.512659
 OpenStreetMap,node/10821759903,,,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,,Voiture|Vélo,,,,,,,non,,50.873337,5.558982
-OpenStreetMap,node/10821776775,,,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,4,Voiture|Vélo,,,,,,,non,,50.889625,5.526905
+OpenStreetMap,node/10821776775,,,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,4,Voiture|Vélo,,,,,,,non,,50.889693,5.526901
 OpenStreetMap,node/10821780734,,,,Non renseigné,Flandre,Bilzen-Hoeselt,,,,non,inconnue,,,2,Voiture|Vélo,,,,,,,non,,50.846354,5.577487
 OpenStreetMap,node/10826834026,,,Allego,Allego,Flandre,Lochristi,,,11.0,non,lente,AC,Type 2,2,Voiture,oui,,Application,non,yes,24/7,oui,,51.091437,3.844741
 OpenStreetMap,node/10826872702,,,Allego,Allego,Flandre,Lochristi,,,,non,inconnue,,,2,Voiture,oui,,,,,24/7,oui,,51.094848,3.83344
@@ -6889,6 +6889,8 @@ OpenStreetMap,node/14497642083,,,,Non renseigné,Wallonie,Andenne,,,,non,inconnu
 OpenStreetMap,node/14501263059,,,ThePluginCompany,ThePluginCompany,Wallonie,Eghezée,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.587277,4.911585
 OpenStreetMap,node/14501703866,,,Bellade,Bellade,Flandre,Putte,,,160.0,non,ultra,DC,CCS,2,Voiture,,,,,,,non,,51.061221,4.657662
 OpenStreetMap,node/14505945744,,,TotalEnergies,TotalEnergies,Flandre,Lubbeek,,,22.0,non,acceleree,AC,Type 2,4,Voiture,,,,,,,non,,50.895928,4.767309
+OpenStreetMap,node/14508326167,,,Allego,Allego,Flandre,Tervuren,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,,24/7,oui,,50.816742,4.552788
+OpenStreetMap,node/14508683502,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,22,Voiture,,,,,,,non,,51.057669,3.756077
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767077
@@ -6984,7 +6986,6 @@ OpenStreetMap,way/1333264057,,,Q75560554,Q75560554,Flandre,Gent,,,,non,inconnue,
 OpenStreetMap,way/1337257685,,,Certipower,Certipower,Flandre,Veurne,,,150.0,non,ultra,DC,CCS,8,Voiture,oui,,,,yes,,non,,51.084865,2.640651
 OpenStreetMap,way/1337344976,,,TotalEnergies,TotalEnergies,Flandre,Antwerpen,,,,non,inconnue,DC,CCS|CHAdeMO,10,Voiture,oui,,Application,,yes,24/7,oui,,51.208162,4.439574
 OpenStreetMap,way/1337372437,,,,Non renseigné,Flandre,Gent,,,,non,inconnue,,,24,Voiture,,,,,,,non,,51.075007,3.77755
-OpenStreetMap,way/1339266409,,,Allego,Allego,Flandre,Tervuren,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,,24/7,oui,,50.816737,4.55286
 OpenStreetMap,way/1344559302,,,,Non renseigné,Wallonie,Herve,,,350.0,non,ultra,DC,,8,Voiture,,,,,,,non,,50.646708,5.824266
 OpenStreetMap,way/1346428092,,,TotalEnergies,TotalEnergies,Flandre,Antwerpen,,,150.0,non,ultra,DC,CCS|CHAdeMO,10,Voiture,oui,,Application,non,yes,24/7,oui,,51.192106,4.420023
 OpenStreetMap,way/1346451925,,Laadplein Voeders Decadt,Powerland,Powerland,Flandre,Staden,,,300.0,non,ultra,DC,Type 2|CCS|Prise domestique,22,Voiture|Vélo|Poids lourd,oui,,Application,non,yes,24/7,oui,,50.94175,3.05673
