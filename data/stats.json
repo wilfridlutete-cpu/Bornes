@@ -1,32 +1,32 @@
 {
-  "genere_le": "2026-12-22T03:27:37Z",
-  "total": 7388,
-  "points": 26288,
+  "genere_le": "2026-12-23T02:32:39Z",
+  "total": 7392,
+  "points": 26306,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5636
+    "OpenStreetMap": 5640
   },
   "par_region": {
-    "Bruxelles-Capitale": 1972,
-    "Flandre": 4674,
+    "Bruxelles-Capitale": 1973,
+    "Flandre": 4677,
     "Wallonie": 742
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1250,
     "rapide": 223,
-    "inconnue": 4156,
-    "ultra": 369
+    "inconnue": 4157,
+    "ultra": 372
   },
   "par_reseau": {
-    "Non renseigné": 2102,
+    "Non renseigné": 2103,
     "Allego": 1059,
     "TotalEnergies": 1045,
     "EnergyVision": 860,
     "ENGIE Vianeo": 293,
     "Blue Corner": 196,
     "DATS 24 (Colruyt)": 148,
-    "Electra": 120,
+    "Electra": 122,
     "Lidl": 107,
     "EVBox": 73,
     "Mobility Plus": 52,
@@ -36,7 +36,7 @@
     "IONITY": 42,
     "D’Ieteren Energy": 41,
     "Tesla": 41,
-    "Sparki": 40,
+    "Sparki": 41,
     "Smappee": 37,
     "Q8": 37,
     "Blink Charging": 35,

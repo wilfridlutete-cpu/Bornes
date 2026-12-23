@@ -31,7 +31,7 @@ Bruxelles Mobilité,,d0b5294a-5ed7-11ec-b4cf-42010a840003,,Allego,Allego,Bruxell
 Bruxelles Mobilité,,0aa2086c-b60b-11ee-9c83-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Etterbeek,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8367,4.3758
 Bruxelles Mobilité,node/12104396179,795d2796-ac01-11ee-a193-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Saint-Gilles,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8313,4.3451
 Bruxelles Mobilité,,af0d6db0-805b-11e8-b37c-42010a840002,,Interparking,Interparking,Bruxelles-Capitale,Bruxelles,,Autre,22.0,oui,acceleree,AC,Type 2,30,Voiture,,,,,,,non,,50.8428,4.3698
-Bruxelles Mobilité,,5a1c6742-f684-11ef-a5c8-42010aa400b8,,Electra,Electra,Bruxelles-Capitale,,,Parking,50.0,oui,rapide,DC,CCS,4,Voiture,,,,,,,non,,50.7944,4.4798
+Bruxelles Mobilité,,5a1c6742-f684-11ef-a5c8-42010aa400b8,,Electra,Electra,Bruxelles-Capitale,Auderghem,,Parking,50.0,oui,rapide,DC,CCS,4,Voiture,,,,,,,non,,50.7944,4.4798
 Bruxelles Mobilité,node/11293476647,8c07f942-69fe-11ee-9d05-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Bruxelles,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8728,4.3416
 Bruxelles Mobilité,,0fc8fabe-6eb5-11ee-9076-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Woluwe-Saint-Lambert,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8452,4.4235
 Bruxelles Mobilité,,37fcf944-7fff-11ee-8247-42010aa40fc0,,EnergyVision,EnergyVision,Bruxelles-Capitale,Watermael-Boitsfort,,,7.4,oui,lente,AC,Type 2,2,Voiture,,,,,,,non,,50.8065,4.4074
@@ -6891,6 +6891,7 @@ OpenStreetMap,node/14501703866,,,Bellade,Bellade,Flandre,Putte,,,160.0,non,ultra
 OpenStreetMap,node/14505945744,,,TotalEnergies,TotalEnergies,Flandre,Lubbeek,,,22.0,non,acceleree,AC,Type 2,4,Voiture,,,,,,,non,,50.895928,4.767309
 OpenStreetMap,node/14508326167,,,Allego,Allego,Flandre,Tervuren,,,,non,inconnue,AC,Type 2,2,Voiture,oui,,,,,24/7,oui,,50.816742,4.552788
 OpenStreetMap,node/14508683502,,,TotalEnergies,TotalEnergies,Flandre,Gent,,,,non,inconnue,,,22,Voiture,,,,,,,non,,51.057669,3.756077
+OpenStreetMap,node/14511726817,,,,Non renseigné,Flandre,Kruisem,,,,non,inconnue,,,2,Voiture,,,,,,,non,,50.925083,3.552811
 OpenStreetMap,way/172153661,,Gentbrugge Noord,Fastned,Fastned,Flandre,Gent,,,,non,inconnue,,,20,Voiture,,,,,,,non,,51.042915,3.78438
 OpenStreetMap,way/316645481,,Boostcharge Mammoetcenter Roeselare,Boostcharge,Boostcharge,Flandre,Roeselare,Brugsesteenweg 413,,300.0,non,ultra,DC,CCS,16,Voiture|Poids lourd,oui,,,non,,24/7,oui,,50.967903,3.119546
 OpenStreetMap,way/336095942,,,,Non renseigné,Flandre,Herenthout,,,,non,inconnue,,,,Voiture,,,,,yes,,non,,51.14127,4.767077
@@ -7387,3 +7388,6 @@ OpenStreetMap,way/1593644908,,,,Non renseigné,Flandre,Kruisem,,,,non,inconnue,,
 OpenStreetMap,way/1593995282,,,Engie,ENGIE Vianeo,Flandre,Lommel,,,22.0,non,acceleree,AC,Type 2,8,Voiture,,,,,,,non,,51.246028,5.303972
 OpenStreetMap,way/1594054548,,,DATS 24,DATS 24 (Colruyt),Flandre,Lommel,,,320.0,non,ultra,DC,Type 2|CCS,10,Voiture,oui,,,,,,non,,51.229365,5.319995
 OpenStreetMap,way/1595805856,,,,Non renseigné,Flandre,Erpe-Mere,,,,non,inconnue,,,,Voiture,,,,,,,non,,50.930244,3.960076
+OpenStreetMap,way/1596667754,,,Electra,Electra,Flandre,Overijse,,,400.0,non,ultra,DC,CCS,8,Voiture,oui,,,,,,non,,50.78506,4.502089
+OpenStreetMap,way/1596667755,,Sparki Overijse,Sparki,Sparki,Flandre,Overijse,,,600.0,non,ultra,DC,CCS,4,Voiture,oui,,,,,,non,,50.789225,4.493106
+OpenStreetMap,way/1596667758,,,Electra,Electra,Bruxelles-Capitale,Auderghem,,,300.0,non,ultra,DC,CCS,4,Voiture,oui,,,,,,non,,50.794785,4.478877
