@@ -1,32 +1,32 @@
 {
-  "genere_le": "2026-12-23T02:32:39Z",
-  "total": 7392,
-  "points": 26306,
+  "genere_le": "2026-12-24T02:44:12Z",
+  "total": 7395,
+  "points": 26320,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5640
+    "OpenStreetMap": 5643
   },
   "par_region": {
     "Bruxelles-Capitale": 1973,
-    "Flandre": 4677,
-    "Wallonie": 742
+    "Flandre": 4678,
+    "Wallonie": 744
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1250,
     "rapide": 223,
-    "inconnue": 4157,
-    "ultra": 372
+    "inconnue": 4159,
+    "ultra": 373
   },
   "par_reseau": {
     "Non renseigné": 2103,
     "Allego": 1059,
-    "TotalEnergies": 1045,
+    "TotalEnergies": 1046,
     "EnergyVision": 860,
     "ENGIE Vianeo": 293,
     "Blue Corner": 196,
     "DATS 24 (Colruyt)": 148,
-    "Electra": 122,
+    "Electra": 123,
     "Lidl": 107,
     "EVBox": 73,
     "Mobility Plus": 52,
@@ -134,6 +134,7 @@
     "Threeforce Charging Station": 2,
     "Bio-Planet": 2,
     "Province de Liège": 2,
+    "Threeforce": 2,
     "Biebuyck": 2,
     "Ministry of Solar": 2,
     "Maison du Tourisme du Pays de Herve": 2,
@@ -258,7 +259,6 @@
     "alligio": 1,
     "GC De Bosuil": 1,
     "Gemeente Lubbeek": 1,
-    "Threeforce": 1,
     "Stad Bilzen": 1,
     "Spelsberg": 1,
     "Wallbox": 1,
