@@ -1,27 +1,27 @@
 {
-  "genere_le": "2026-12-24T02:44:12Z",
-  "total": 7395,
-  "points": 26320,
+  "genere_le": "2026-12-25T02:39:44Z",
+  "total": 7396,
+  "points": 26322,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5643
+    "OpenStreetMap": 5644
   },
   "par_region": {
     "Bruxelles-Capitale": 1973,
-    "Flandre": 4678,
+    "Flandre": 4679,
     "Wallonie": 744
   },
   "par_classe": {
     "lente": 1390,
-    "acceleree": 1250,
+    "acceleree": 1251,
     "rapide": 223,
     "inconnue": 4159,
     "ultra": 373
   },
   "par_reseau": {
-    "Non renseigné": 2103,
+    "Non renseigné": 2102,
     "Allego": 1059,
-    "TotalEnergies": 1046,
+    "TotalEnergies": 1047,
     "EnergyVision": 860,
     "ENGIE Vianeo": 293,
     "Blue Corner": 196,
@@ -47,11 +47,11 @@
     "Interparking": 23,
     "ChargePoint": 22,
     "EnergyDrive": 20,
+    "Alfen": 19,
     "Aldi": 19,
     "Optiload": 18,
     "Ecotap": 18,
     "Powerdot": 18,
-    "Alfen": 18,
     "STIB/MIVB": 18,
     "Eneco": 17,
     "PowerGo": 16,
