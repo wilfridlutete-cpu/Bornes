@@ -1,21 +1,21 @@
 {
-  "genere_le": "2026-12-25T02:39:44Z",
-  "total": 7396,
-  "points": 26322,
+  "genere_le": "2026-12-26T02:26:50Z",
+  "total": 7395,
+  "points": 26320,
   "par_source": {
     "Bruxelles Mobilité": 1752,
-    "OpenStreetMap": 5644
+    "OpenStreetMap": 5643
   },
   "par_region": {
     "Bruxelles-Capitale": 1973,
     "Flandre": 4679,
-    "Wallonie": 744
+    "Wallonie": 743
   },
   "par_classe": {
     "lente": 1390,
     "acceleree": 1251,
     "rapide": 223,
-    "inconnue": 4159,
+    "inconnue": 4158,
     "ultra": 373
   },
   "par_reseau": {
@@ -74,11 +74,11 @@
     "Powerland": 6,
     "Eranovum": 6,
     "smoov": 6,
-    "Powerdale": 6,
     "Hypercharger": 6,
     "Spirii": 5,
     "CenEnergy": 5,
     "Smoov": 5,
+    "Powerdale": 5,
     "ThePluginCompany": 5,
     "Emyon": 5,
     "charge.brussels": 5,
